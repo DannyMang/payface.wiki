@@ -2,7 +2,7 @@
 
 **Make sure to use the correct branch when working on this project (e.g. ml branch for ml stuff and flutter for flutter stuff)
 
-## ML Backend Setup (only needed if you're working on the ml)
+## Face Recognition (only needed if you're working on the face recognition code)
 
 **Note: these instructions work for python 3.10.x. Other python versions may work, but there is no guarantee
 
@@ -51,7 +51,7 @@ from [here](https://github.com/z-mahmud22/Dlib_Windows_Python3.x), and then inst
 
 If all goes well, you should see a graphical popup with the visual output of your camera.
 
-## Flutter Frontend setup (only needed if you're working on flutter)
+## Flutter setup (only needed if you're working on the flutter code)
 
 This project is a starting point for a Flutter application.
 
