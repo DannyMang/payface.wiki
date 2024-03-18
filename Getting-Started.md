@@ -1,8 +1,6 @@
 # Here we will guide you through setting up this project for local development
 
-**Make sure to use the correct branch when working on this project (e.g. ml branch for ml stuff and flutter for flutter stuff)
-
-## Face Recognition (only needed if you're working on the face recognition code)
+## Face Recognition setup (only needed if you're working on the face recognition code)
 
 **Note: these instructions work for python 3.10.x. Other python versions may work, but there is no guarantee
 
