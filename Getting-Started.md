@@ -2,7 +2,7 @@
 
 **Make sure to use the correct branch when working on this project (e.g. ml branch for ml stuff and flutter for flutter stuff)
 
-## ML Backend Setup (only needed if you're working on the ml
+## ML Backend Setup (only needed if you're working on the ml)
 
 **Note: these instructions work for python 3.10.x. Other python versions may work, but there is no guarantee
 
